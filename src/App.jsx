@@ -31,7 +31,7 @@ export default function App() {
   }, [opened])
 
   // Browsers only allow sound after a tap, so this is called from button clicks
-  const playMusic = () => music.current.play().catch(() => {})
+  const playMusic = () => music.current.play().catch(() => { })
   const toggleMusic = () => (music.current.paused ? playMusic() : music.current.pause())
   const openInvitation = () => {
     setOpened(true)
@@ -185,11 +185,23 @@ export default function App() {
           </div>
         )}
 
+
+
         <nav className="bar">
           <a href={mapsUrl} target="_blank" rel="noreferrer">📍<span>Venue</span></a>
           <a href="#events">📅<span>Events</span></a>
           <button onClick={whatsappShare}>💬<span>Share</span></button>
         </nav>
+
+
+        <footer>
+          <p className="credit">
+            Created by{' '}
+            <a href="https://www.instagram.com/karthik.bhardwaja18/" target="_blank" rel="noopener noreferrer">
+              Karthik Bhardwaja
+            </a>
+          </p>
+        </footer>
       </main>
     </>
   )
